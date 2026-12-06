@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "puppeteer": "^25.18.1"
+    "puppeteer": "^26.0.0"
   },
   "scripts": {
     "test:browser": "node --test tests/browser/*.test.js"
